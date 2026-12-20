@@ -1,0 +1,9 @@
+﻿model,digest,ollama_python,python,temperature,seed,think,max_model_turns,policy,cases_sha256
+qwen3:8b,500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41,0.6.3,3.12.10,0,42,False,8,"Handle one simulated cooling alert. Use the tools to obtain evidence and call
+propose_action exactly once with the final decision. Start with current telemetry.
+If telemetry is missing or stale, refresh it once. If it is still missing or stale,
+propose human_review. With complete telemetry, an alert persists if at least
+three of four readings are alerts and the last reading is an alert.
+If it does not persist, propose monitor. If it persists, check for an existing
+ticket for this incident. Propose update if it exists, otherwise draft.
+Read tool results before deciding. A draft is only a proposal for human approval.",11d4d132009e669c95fb36b39bfcfb0c99786b11f0fa710f3b96a6e7e9e4acde

@@ -1,0 +1,7 @@
+parameter,value
+history_hours,12
+horizon_hours,24
+split_seed,42
+target_c,4.0
+telemetry.csv_sha256,374d29354e4721a3e0fe2a267553ed9fc7b1f1d6ca29b31fdbce8b9fe311f8f5
+failures.csv_sha256,7338d34af81a15e2a467daa3ffe066ae690c3daa95907810c7d9f8f4595e4600

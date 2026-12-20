@@ -1,0 +1,15 @@
+check,passed
+exact_reproducibility,True
+expected_rows,True
+unique_keys,True
+hourly_continuity,True
+finite_numeric,True
+duty_bounds,True
+one_event_max,True
+expected_failures,True
+healthy_no_failure,True
+healthy_loads,True
+events_have_12h_history,True
+event_keys_exist,True
+healthy_recovery_within_24h,True
+some_failure_precursors,True

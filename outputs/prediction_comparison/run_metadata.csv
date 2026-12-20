@@ -1,0 +1,6 @@
+parameter,value
+intercept,-10.464543593553941
+C,1.0
+python,3.12.10
+scikit_learn,1.9.1
+windows_sha256,a5655d5489a2fb8e58082ee2adbde1b3e257094cbbb980e6e7c10496c364c8a9

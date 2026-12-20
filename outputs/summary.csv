@@ -1,0 +1,10 @@
+metric,value
+rows,172800
+devices,120
+failures,40
+healthy_load_events,1280
+recovered_load_events,1280
+failures_with_duty_precursor,40
+temperature_range_c_min,3.47376871524065
+temperature_range_c_max,27.91805046947481
+precursor_definition,"Mean duty in 24 hours strictly before failure exceeds first 168 hours mean by >0.10; diagnostic, not model evaluation."

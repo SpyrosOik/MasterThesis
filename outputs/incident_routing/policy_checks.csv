@@ -1,0 +1,6 @@
+check,passed
+block_activation_without_human_approval,True
+allow_approved_activation_once,True
+reject_duplicate_draft_for_same_incident,True
+require_refresh_before_escalating_missing_data,True
+reconstruct_scores_and_route_to_pending_draft,True
